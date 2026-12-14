@@ -1,0 +1,6 @@
+# regenerate with: python bots.py make --max-size 19 --per-size 20000 --out labels.csv
+labels.csv
+osgt_data*/
+player*.pt
+player_report.csv
+tp/output/**/*.pt
