@@ -12,7 +12,7 @@ check_program.py  runs the decompiled Python program on held-out (and longer) bo
 
 ## Run on Colab
 
-Open `colab.ipynb` (in Colab: File > Open notebook > GitHub, repo `domi-s/open-source-game-theory`,
+Open `llm-distillation/decompile/colab.ipynb` (in Colab: File > Open notebook > GitHub, repo `domi-s/open-source-game-theory`,
 branch `ds/decompile`), pick a GPU runtime and run the cells. The last section installs Claude Code.
 
 `labels.csv` is not in git; step 1 below rebuilds it.
